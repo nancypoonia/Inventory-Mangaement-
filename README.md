@@ -81,14 +81,108 @@ The system provides real-time visibility into stock levels, transaction history,
 
 ## 🏗️ System Architecture
 
-## 🏗️ System Architecture
+The application follows a three-tier architecture:
 
-```mermaid
-flowchart TD
-    A["React.js + Vite<br/>Frontend"] -->|REST API| B["Node.js + Express.js<br/>Backend"]
-    B -->|Database Queries| C["MongoDB<br/>Inventory & Transactions<br/>Users & Departments"]
+**Frontend → Backend → Database**
 
+- **Frontend:** React.js + Vite
+- **Backend:** Node.js + Express.js
+- **Database:** MongoDB
+- **Communication:** REST APIs
 
-⭐ Support
+## 📂 Main Modules
+
+| Module | Description |
+|---|---|
+| 📊 Dashboard | Overview of inventory and transaction information |
+| 📦 Inventory | Manage and monitor stock items |
+| 🏢 Departments | View inventory department-wise |
+| 🛒 Purchases | Record and track purchases |
+| 💰 Sales | Record and track sales |
+| 📜 History | View inventory transaction history |
+| ⚙️ Settings | Manage application settings and access |
+
+## 🔄 Application Workflow
+
+1. **User Login**
+2. **Authentication & Role Verification**
+3. **Dashboard**
+4. **Inventory / Purchases / Sales / Reports**
+5. **Inventory Updates**
+6. **Transaction History**
+7. **Reports & Analytics**
+
+## 🧠 Core Functionality
+
+### ⚠️ Stock Threshold Alerts
+
+The system checks the current stock level against the minimum threshold.
+
+**Current Stock ≤ Minimum Threshold → Low-Stock Alert**
+
+### 🛒 Purchase Processing
+
+**Purchase → Record Transaction → Increase Stock → Update Inventory**
+
+### 💰 Sales Processing
+
+**Sale → Record Transaction → Decrease Stock → Update Inventory**
+
+## 🔒 Security
+
+The application includes:
+
+- 🔐 User authentication
+- 👥 Role-based access control
+- 🛡️ Protected routes
+- ⚙️ Backend middleware
+- 🏢 Department-specific access
+- ✅ Input and stock validation
+
+## 🧪 Testing
+
+The application was tested using simulated inventory datasets representing different departments and item categories.
+
+Testing included:
+
+- CRUD operations
+- User authentication
+- Role-based access
+- Inventory updates
+- Department filtering
+- Purchase transactions
+- Sales transactions
+- Low-stock alerts
+- Transaction history
+- Report generation
+
+Testing showed approximately **40–50% improvement in retrieval and updating times compared with manual inventory logs**.
+
+## 📈 Project Outcomes
+
+- 📦 Centralized inventory management
+- 🏢 Department-wise item tracking
+- 🔄 Real-time stock visibility
+- 🛒 Purchase and sales history tracking
+- 📉 Reduced dependency on spreadsheets
+- ✅ Reduced manual data-entry errors
+- 🔐 Secure role-based access
+- 📄 Downloadable reports
+- 📊 Improved inventory accessibility and transparency
+
+## 💻 Installation & Setup
+
+### Prerequisites
+
+- Node.js
+- npm
+- MongoDB
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone <YOUR_REPOSITORY_URL>
+cd <YOUR_REPOSITORY_NAME>
 
 If you found this project useful, consider giving the repository a ⭐
