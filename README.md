@@ -1,4 +1,3 @@
-````markdown
 # 📦 InventoryPro — Inventory Management System
 
 A full-stack web-based **Inventory Management System** built using the **MERN stack** to streamline inventory tracking, stock movement, purchases, sales, and department-wise inventory management.
@@ -104,23 +103,16 @@ The system provides real-time visibility into stock levels, transaction history,
 │ Inventory & Transactions│
 │ Users & Departments     │
 └─────────────────────────┘
-````
-
-## 📂 Main Modules
-
-| Module         | Description                                       |
-| -------------- | ------------------------------------------------- |
-| 📊 Dashboard   | Overview of inventory and transaction information |
-| 📦 Inventory   | Manage and monitor stock items                    |
-| 🏢 Departments | View inventory department-wise                    |
-| 🛒 Purchases   | Record and track purchases                        |
-| 💰 Sales       | Record and track sales                            |
-| 📜 History     | View inventory transaction history                |
-| ⚙️ Settings    | Manage application settings and access            |
-
-## 🔄 Application Workflow
-
-```text
+📂 Main Modules
+Module	Description
+📊 Dashboard	Overview of inventory and transaction information
+📦 Inventory	Manage and monitor stock items
+🏢 Departments	View inventory department-wise
+🛒 Purchases	Record and track purchases
+💰 Sales	Record and track sales
+📜 History	View inventory transaction history
+⚙️ Settings	Manage application settings and access
+🔄 Application Workflow
 User Login
     ↓
 Authentication & Role Verification
@@ -136,21 +128,12 @@ Dashboard
        └──────────────┴──────────────┘
                       ↓
               Updated Inventory
-```
-
-## 🧠 Core Functionality
-
-### Stock Threshold Alerts
-
-```text
+🧠 Core Functionality
+Stock Threshold Alerts
 Current Stock ≤ Minimum Threshold
                 ↓
           Low-Stock Alert
-```
-
-### Transaction Processing
-
-```text
+Transaction Processing
 Purchase
    ↓
 Record Transaction
@@ -158,9 +141,6 @@ Record Transaction
 Increase Stock
    ↓
 Update Inventory
-```
-
-```text
 Sale
    ↓
 Record Transaction
@@ -168,158 +148,114 @@ Record Transaction
 Decrease Stock
    ↓
 Update Inventory
-```
-
-## 🔒 Security
+🔒 Security
 
 The application includes:
 
-* User authentication
-* Role-based access control
-* Protected routes
-* Backend middleware
-* Department-specific access
-* Input and stock validation
-
-## 🧪 Testing
+User authentication
+Role-based access control
+Protected routes
+Backend middleware
+Department-specific access
+Input and stock validation
+🧪 Testing
 
 The application was tested using simulated inventory datasets representing different departments and item categories.
 
 Testing included:
 
-* CRUD operations
-* Authentication
-* Role-based access
-* Inventory updates
-* Department filtering
-* Purchase transactions
-* Sales transactions
-* Low-stock alerts
-* Transaction history
-* Report generation
+CRUD operations
+Authentication
+Role-based access
+Inventory updates
+Department filtering
+Purchase transactions
+Sales transactions
+Low-stock alerts
+Transaction history
+Report generation
 
-Testing showed approximately **40–50% improvement in retrieval and updating times compared with manual inventory logs**.
+Testing showed approximately 40–50% improvement in retrieval and updating times compared with manual inventory logs.
 
-## 📈 Project Outcomes
-
-* Centralized inventory management
-* Department-wise item tracking
-* Real-time stock visibility
-* Purchase and sales history tracking
-* Reduced dependency on spreadsheets
-* Reduced manual data-entry errors
-* Secure role-based access
-* Downloadable reports
-* Improved inventory accessibility and transparency
-
-## 💻 Installation & Setup
-
-### Prerequisites
-
-* Node.js
-* npm
-* MongoDB
-* Git
-
-### Clone the Repository
-
-```bash
+📈 Project Outcomes
+Centralized inventory management
+Department-wise item tracking
+Real-time stock visibility
+Purchase and sales history tracking
+Reduced dependency on spreadsheets
+Reduced manual data-entry errors
+Secure role-based access
+Downloadable reports
+Improved inventory accessibility and transparency
+💻 Installation & Setup
+Prerequisites
+Node.js
+npm
+MongoDB
+Git
+Clone the Repository
 git clone <YOUR_REPOSITORY_URL>
 cd <YOUR_REPOSITORY_NAME>
-```
-
-### Install Dependencies
+Install Dependencies
 
 For the frontend:
 
-```bash
 cd frontend
 npm install
-```
 
 For the backend:
 
-```bash
 cd backend
 npm install
-```
+Environment Variables
 
-### Environment Variables
+Create a .env file in the backend directory:
 
-Create a `.env` file in the backend directory:
-
-```env
 PORT=<YOUR_PORT>
 MONGODB_URI=<YOUR_MONGODB_CONNECTION_STRING>
 JWT_SECRET=<YOUR_SECRET_KEY>
-```
-
-### Run the Backend
-
-```bash
+Run the Backend
 cd backend
 npm run dev
-```
-
-### Run the Frontend
+Run the Frontend
 
 Open another terminal:
 
-```bash
 cd frontend
 npm run dev
-```
-
-## 📸 Screenshots
+📸 Screenshots
 
 Add screenshots of the application here.
 
-### Dashboard
-
-```markdown
+Dashboard
 ![Dashboard](./screenshots/dashboard.png)
-```
-
-### Inventory
-
-```markdown
+Inventory
 ![Inventory](./screenshots/inventory.png)
-```
-
-### Transactions
-
-```markdown
+Transactions
 ![Transactions](./screenshots/transactions.png)
-```
+🔮 Future Enhancements
+📊 Predictive inventory analytics
+🤖 Stock shortage forecasting
+📷 Barcode integration
+📡 RFID integration
+👥 More granular user permissions
+💾 Automated database backups
+📝 Advanced system logging
+🏭 Multi-plant inventory management
+📈 Vendor and supplier analytics
+👩‍💻 Developer
 
-## 🔮 Future Enhancements
-
-* 📊 Predictive inventory analytics
-* 🤖 Stock shortage forecasting
-* 📷 Barcode integration
-* 📡 RFID integration
-* 👥 More granular user permissions
-* 💾 Automated database backups
-* 📝 Advanced system logging
-* 🏭 Multi-plant inventory management
-* 📈 Vendor and supplier analytics
-
-## 👩‍💻 Developer
-
-**Nancy**
+Nancy
 
 Full Stack Developer
 BML Munjal University
 
-### Project
+Project
 
-**InventoryPro — Inventory Management System**
+InventoryPro — Inventory Management System
 
-Developed during Practice School-II at **Rico Auto Industries Ltd.**
+Developed during Practice School-II at Rico Auto Industries Ltd.
 
-## ⭐ Support
+⭐ Support
 
 If you found this project useful, consider giving the repository a ⭐.
-
-```
-```
