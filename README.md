@@ -81,28 +81,14 @@ The system provides real-time visibility into stock levels, transaction history,
 
 ## 🏗️ System Architecture
 
-```text
-┌─────────────────────────┐
-│       React.js          │
-│       + Vite            │
-│      Frontend           │
-└────────────┬────────────┘
-             │
-             │ REST API
-             ▼
-┌─────────────────────────┐
-│      Node.js            │
-│      Express.js         │
-│       Backend            │
-└────────────┬────────────┘
-             │
-             │ Database Queries
-             ▼
-┌─────────────────────────┐
-│       MongoDB           │
-│ Inventory & Transactions│
-│ Users & Departments     │
-└─────────────────────────┘
+The application follows a three-tier architecture:
+
+**Frontend → Backend → Database**
+
+- **Frontend:** React.js + Vite
+- **Backend:** Node.js + Express.js
+- **Database:** MongoDB
+- **Communication:** REST APIs
 
 ## 📂 Main Modules
 
